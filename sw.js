@@ -1,12 +1,12 @@
-const CACHE_NAME = 'fenomeno-atmosferico-v1';
+const CACHE_NAME = 'fenomeno-atmosferico-v2';
 const ASSETS_TO_CACHE = [
   './',
   './index.html',
   './manifest.webmanifest',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/apple-touch-icon.png',
-  './icons/icon.svg'
+  './icon-192.png',
+  './icon-512.png',
+  './apple-touch-icon.png',
+  './icon.svg'
 ];
 
 self.addEventListener('install', (event) => {

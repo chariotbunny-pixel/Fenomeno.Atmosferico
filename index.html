@@ -14,6 +14,14 @@
       content="Un viaggio atmosferico interattivo tra luce, vento e sera per scoprire il fenomeno naturale che rispecchia la tua energia."
     />
     <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#0a071a" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Fenomeno" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
     <style>
       :root {
         --font-display: 'SF Pro Display', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
@@ -5579,6 +5587,13 @@
         initAmbientSky();
         renderView();
       })();
+    </script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('./sw.js').catch(function () {});
+        });
+      }
     </script>
   </body>
 </html>
